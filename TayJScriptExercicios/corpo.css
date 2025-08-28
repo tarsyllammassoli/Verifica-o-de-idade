@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+body{
+    font-family: "Pixelify Sans", sans-serif;
+    color: rgb(255, 255, 255);
+    margin: auto;
+    background-color: rgb(216, 216, 216);
+    text-align: center;
+    padding-left: 750px;
+    padding-top: 300px;
+}
+
+div#body{
+    width: 400px;
+    height: 150px;
+    padding-top: 55px;
+    padding-bottom: 6px;
+    background-color: rgb(20, 47, 87);
+    border-radius: 0px 90px 0px 90px;
+}
+div#res{
+    font-size: 26px;
+}
+input{
+    width: 70px;
+}
+input#value{
+    margin: auto;
+    color: rgb(226, 226, 226);
+    border-radius: 10px;
+}
